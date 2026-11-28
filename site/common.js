@@ -40,3 +40,28 @@ if (typeof projectCatalogue !== 'undefined') {
     });
   }
 }
+
+// Menú: en móvil el menú se desplaza en horizontal; mostrar el filtro activo.
+(function () {
+  const nav = document.querySelector('header nav');
+  const current = nav && nav.querySelector('[aria-current="page"]');
+  if (current && nav.scrollWidth > nav.clientWidth) {
+    nav.scrollLeft = current.offsetLeft - nav.clientWidth / 2 + current.offsetWidth / 2;
+  }
+})();
+
+// Entrada suave de tarjetas y bloques al aparecer en pantalla.
+(function () {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const items = document.querySelectorAll('.project-tile, .project-block, .next-project');
+  if (!items.length) return;
+  document.documentElement.classList.add('js-reveal');
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  items.forEach((el, i) => {
+    el.classList.add('reveal');
+    el.style.transitionDelay = (el.classList.contains('project-tile') ? Math.min(i, 3) * 70 : 0) + 'ms';
+    io.observe(el);
+  });
+})();

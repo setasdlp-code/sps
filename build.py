@@ -264,7 +264,7 @@ def pagina_bio():
                f'{DOM}/assets/optimized/{soc["archivo"]}-{soc["ancho_max"]}.webp', soc['alt'])
         + menu('bio', con_filtros=False)
         + '<main id="contenido" class="bio-page">' + leer(os.path.join(CONTENIDO, 'bio.html')).rstrip('\n') + '</main>'
-        + PIE + f'<script src="/bio.js?v={V["bio.js"]}"></script></body></html>'
+        + PIE + f'<script src="/common.js?v={V["common.js"]}"></script><script src="/bio.js?v={V["bio.js"]}"></script></body></html>'
     )
 
 
@@ -294,7 +294,7 @@ def pagina_contacto():
                f'{DOM}/assets/optimized/{soc["archivo"]}-{soc["ancho_max"]}.webp', soc['alt'])
         + menu('contacto', con_filtros=False)
         + '<main id="contenido" class="bio-page">' + cuerpo + '</main>'
-        + PIE + f'<script src="/contacto.js?v={V["contacto.js"]}"></script></body></html>'
+        + PIE + f'<script src="/common.js?v={V["common.js"]}"></script><script src="/contacto.js?v={V["contacto.js"]}"></script></body></html>'
     )
 
 
