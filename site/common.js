@@ -65,3 +65,11 @@ if (typeof projectCatalogue !== 'undefined') {
     io.observe(el);
   });
 })();
+
+// "Todos los proyectos" vuelve al filtro desde el que se llegó.
+(function () {
+  const link = document.querySelector('.back-to-all a');
+  const filter = new URLSearchParams(location.search).get('tipo');
+  const target = filter && document.querySelector('header nav [data-filter="' + filter + '"]');
+  if (link && target) link.href = target.getAttribute('href');
+})();

@@ -194,6 +194,7 @@ def ficha(clave, en_ventana):
         '<section class="next-project" aria-label="Siguiente proyecto"><p>Siguiente proyecto</p>'
         f'<a class="next-project-link" href="/{sig}/">{img_sig}'
         f'<span class="next-project-caption"><span>{esc(ps["titulo"])}</span><span aria-hidden="true">↗</span></span></a></section>'
+        + ('' if en_ventana else '<p class="back-to-all"><a class="text-link" href="/"><span aria-hidden="true">←</span> Todos los proyectos</a></p>')
     )
 
 
