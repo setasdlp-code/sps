@@ -279,7 +279,6 @@ def pagina_contacto():
         '<section class="bio-layout contact-layout" aria-labelledby="contact-heading">'
         '<div class="bio-side"><h1 id="contact-heading">Contacto</h1></div>'
         '<div class="bio-main">'
-        '<p class="bio-lead">Escríbeme para proyectos, proyecciones o colaboraciones.</p>'
         '<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">'
         f'<input type="hidden" name="access_key" value="{esc(CLAVE_FORMULARIO)}">'
         '<input type="hidden" name="subject" value="Mensaje desde sebastianpinzon.com">'
