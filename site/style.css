@@ -69,3 +69,10 @@ nav a{flex:none}
 @media(prefers-reduced-motion:reduce){.js-reveal .reveal{opacity:1;transform:none}}
 @media(min-width:621px){header nav{font-size:13px;gap:10px 22px}}
 @media(max-width:620px){header .wordmark,body:has(.portfolio) header .wordmark{text-align:left;max-width:none;margin:0}}
+/* --- Fichas: etiquetas legibles, listas en dos columnas, zonas táctiles --- */
+.project-block h2,.project-kicker,.project-participation>p{font-size:12px}
+footer{font-size:12px}
+.project-awards{max-width:none}
+@media(min-width:901px){.project-awards{grid-template-columns:1fr 1fr;column-gap:48px;row-gap:12px}}
+.close,.text-link,.film-source-link,.project-permalink,.bio-copy-actions button,.contact-form button{min-height:44px;display:inline-flex;align-items:center}
+.js-reveal .reveal.is-in{transition-duration:.6s}

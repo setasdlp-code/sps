@@ -167,7 +167,10 @@ def ficha(clave, en_ventana):
     part = ''.join(f'<span>{esc(x)}</span>' for x in p['participacion'])
     enlace = f'<a class="project-permalink" href="/{clave}/">Ver ficha completa ↗</a>' if en_ventana else ''
     secciones = []
-    for s in p['secciones']:
+    orden_secciones = ['Sinopsis', 'El proyecto', 'Fotogramas', 'Artículo', 'Ficha técnica', 'Créditos',
+                       'Escuchar los episodios', 'Festivales y reconocimientos', 'Festivales', 'Selecciones oficiales']
+    secciones_ordenadas = sorted(p['secciones'], key=lambda s: orden_secciones.index(s['titulo']) if s['titulo'] in orden_secciones else 99)
+    for s in secciones_ordenadas:
         clase = 'project-block' + (' ' + s['clase'] if s.get('clase') else '')
         if 'creditos' in s:
             cuerpo = '<dl class="project-credits">' + ''.join(
