@@ -7,7 +7,7 @@
     "Codirección",
     "Edición"
   ],
-  "descripcion": "Cosas extrañas empiezan a suceder en Gigante (Huila) después de la caída de la Gran Ceiba de la Libertad. La vieja profecía del hundimiento de este pequeño pueblo se hace cada vez ",
+  "descripcion": "Un estruendo despierta a Gigante: cae la Ceiba de la Libertad y revive la profecía del hundimiento del pueblo, filmada por sus propios habitantes.",
   "ventana": true,
   "imagen_tarjeta": {
     "archivo": "gigante0",
@@ -38,7 +38,7 @@
     {
       "titulo": "Sinopsis",
       "clase": "project-story",
-      "html": "<p class=\"project-lead\">Cosas extrañas empiezan a suceder en Gigante (Huila) después de la caída de la Gran Ceiba de la Libertad. La vieja profecía del hundimiento de este pequeño pueblo se hace cada vez más fuerte, hasta que su veracidad es innegable. Gigante empieza a hundirse, a medida que se pudren las enormes raíces de la ceiba que sostenían el pueblo, pero muchos deciden quedarse y adaptarse a la nueva realidad.</p><div class=\"project-prose\"><p>Esta película se construye enteramente desde la perspectiva de los celulares y las cámaras de los giganteños quienes empiezan a documentar con ingenio y dedicación el hundimiento de su pueblo, siguiendo una larga línea de auto-representación y periodismo comunitario que ha estado presente en este pequeño pueblo desde hace décadas. GIGANTE es un homenaje metafórico a lo que desapareció y nunca volverá, una forma de hacer tangible un sentimiento de pérdida colectiva y de transformarlo a través de la fuerza del cine participativo, en torno a un árbol que fue símbolo de la libertad en Colombia.</p></div>"
+      "html": "<p class=\"project-lead\">Un estruendo despierta a Gigante en medio de la noche. La Ceiba de la Libertad, el árbol centenario de la plaza, se ha caído.</p><div class=\"project-prose\"><p>Algunos lloran; otros recuerdan la vieja profecía: cuando se pudran las raíces de la ceiba, Gigante se hundirá en el agua y desaparecerá. El pueblo empieza a hundirse, despacio, y muchos deciden quedarse y adaptarse.</p><p>La película está filmada enteramente por los habitantes de Gigante, con sus celulares y cámaras, y con el archivo de <i>Gigante en Noticias</i>, el noticiero comunitario que el pueblo grabó durante décadas. Es una fábula documental sobre la pérdida colectiva y sobre lo que una comunidad puede imaginar junta cuando algo que creía eterno desaparece.</p></div>"
     },
     {
       "titulo": "Créditos",

@@ -6,7 +6,7 @@
   "participacion": [
     "Dirección"
   ],
-  "descripcion": "PALENQUE es un retrato rítmico de San Basilio del Palenque, el primer pueblo en las Américas en haberse liberado del dominio Europeo. Guiado por temas que tocan la vida y la muerte",
+  "descripcion": "Retrato musical de San Basilio de Palenque, el primer pueblo libre de las Américas, entre la vida, la muerte y el ritmo de sus cantos.",
   "ventana": true,
   "imagen_tarjeta": {
     "archivo": "palenque-still",
@@ -37,7 +37,7 @@
     {
       "titulo": "Sinopsis",
       "clase": "project-story",
-      "html": "<p class=\"project-lead\">PALENQUE es un retrato rítmico de San Basilio del Palenque, el primer pueblo en las Américas en haberse liberado del dominio Europeo. Guiado por temas que tocan la vida y la muerte y un constante ritmo musical, Palenque es una oda a un pequeño pueblo que ha contribuido inmensamente a la cultura y memoria colectiva de Colombia.</p>"
+      "html": "<p class=\"project-lead\">En San Basilio de Palenque, el primer pueblo de las Américas que se liberó del dominio colonial europeo, la vida y la muerte se acompañan con música.</p><div class=\"project-prose\"><p>Filmado en 2016, <i>Palenque</i> es un retrato rítmico del pueblo: sus cantos fúnebres, sus fiestas, sus calles y la lengua que ha conservado durante más de cuatrocientos años. La película sigue ese pulso musical para mostrar cómo una comunidad pequeña sostiene una memoria que es parte central de la cultura colombiana.</p></div>"
     },
     {
       "titulo": "Ficha técnica",
