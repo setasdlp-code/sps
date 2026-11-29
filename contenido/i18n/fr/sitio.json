@@ -1,0 +1,12 @@
+{
+  "descripcion": "Films et travaux de Sebastián Pinzón Silva. Filtrer par réalisation, image, caméra ou montage.",
+  "filtros": {
+    "todos": "Tous",
+    "direccion": "Réalisation",
+    "fotografia": "Image",
+    "camara": "Caméra",
+    "iluminacion": "Création lumière",
+    "edicion": "Montage",
+    "asesoria": "Conseil artistique"
+  }
+}

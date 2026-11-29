@@ -1,0 +1,39 @@
+{
+  "tipo": "Documentary",
+  "rol": "Camera",
+  "participacion": [
+    "Camera"
+  ],
+  "descripcion": "Steve James's documentary series about Chicago's 2019 mayoral election and the city in 2020. National Geographic and Hulu.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Chicago elects a mayor in 2019 and, a year later, faces the pandemic and the protests that followed the murder of George Floyd.</p><div class=\"project-prose\"><p>A five-part documentary series directed by Steve James. It begins with Rahm Emanuel's decision not to seek re-election and follows the 2019 mayoral race, which ended in a runoff between Lori Lightfoot and Toni Preckwinkle and in Lightfoot's election.</p><p>The final episode returns to the city in 2020, during the COVID-19 pandemic and the protests after the murder of George Floyd. It premiered on National Geographic on October 29, 2020, and arrived on Hulu the following day.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director",
+          "Steve James"
+        ],
+        [
+          "Producer",
+          "Zak Piper"
+        ],
+        [
+          "Cinematography",
+          "Jackson James and Kevin Shaw"
+        ],
+        [
+          "Editor",
+          "David E. Simpson"
+        ],
+        [
+          "Camera",
+          "Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "tipo": "Music video",
+  "rol": "Cinematography · Editing",
+  "participacion": [
+    "Cinematography and editing"
+  ],
+  "descripcion": "Cyrus Moussavi's short film set to four songs from Moor Mother's Jazz Codes, shot between the Mojave and Leimert Park. On MUBI.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Moor Mother crosses the Mojave Desert and arrives in Leimert Park to play with the elders of the Pan Afrikan Peoples Arkestra.</p><div class=\"project-prose\"><p>A 14-minute short film directed by Cyrus Moussavi to accompany Jazz Codes, the album by Moor Mother (Camae Ayewa) released by ANTI- in July 2022. It brings together four songs from the album: “Woody Shaw,” “Barely Woke,” “Umanzi” and “April 7.”</p><p>The Los Angeles section was filmed at the home of the Pan Afrikan Peoples Arkestra in Leimert Park, the community orchestra founded by Horace Tapscott in 1961, with musicians including Henry “The Skipper” Franklin and Michael Session. It is available on MUBI.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director",
+          "Cyrus Moussavi"
+        ],
+        [
+          "Cinematography",
+          "Sebastián Pinzón, Timothy Fryett"
+        ],
+        [
+          "Editors",
+          "Cyrus Moussavi and Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

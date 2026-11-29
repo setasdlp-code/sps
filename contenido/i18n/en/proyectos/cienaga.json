@@ -1,0 +1,22 @@
+{
+  "tipo": "Documentary short",
+  "rol": "Directing",
+  "participacion": [
+    "Director"
+  ],
+  "descripcion": "Documentary short (2011) about Humberto Camargo, a fisherman in the Ciénaga Grande de Santa Marta, in the aftermath of violence and environmental disaster.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Humberto Camargo fishes in the Ciénaga Grande de Santa Marta, where a massacre and environmental decline changed the lives of fishing families.</p><div class=\"project-prose\"><p>A 2011 documentary short about Humberto Camargo, a fisherman in the Ciénaga Grande de Santa Marta. It shows fishing families displaced by the armed conflict that struck the area a decade earlier, who now live in poverty made worse by the environmental decline of the wetland.</p><p>It screened at DOC NYC, in the Latin American Visions section.</p></div>"
+    },
+    {
+      "titulo": "Technical details",
+      "html": "<ul class=\"project-facts\"><li>Documentary short</li><li>11 min. / 2011</li></ul>"
+    },
+    {
+      "titulo": "Festivals",
+      "html": "<ul class=\"project-awards\"><li>Official selection — DOC NYC, Latin American Visions</li></ul>"
+    }
+  ]
+}

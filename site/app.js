@@ -20,7 +20,7 @@ function openFilm(key, { filter = 'todos', updateHistory = true } = {}) {
     const depth = (history.state?.portfolio?.view === 'film' ? history.state.portfolio.depth : 0) + 1;
     history.pushState({ portfolio: { view: 'film', key, filter, depth } }, '', projectUrl(key, filter));
   }
-  document.title = projectCatalogue[key].title + ' — Sebastián Pinzón Silva';
+  document.title = projectCatalogue[key].title + ' — ' + SITE.name;
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
   document.body.style.overflow = 'hidden';

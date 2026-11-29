@@ -1,0 +1,47 @@
+{
+  "tipo": "Cinéma documentaire",
+  "rol": "Création lumière",
+  "participacion": [
+    "Création lumière"
+  ],
+  "descripcion": "Pacho, un homme de 58 ans, arrive dans un vieux village presque en ruines après un voyage de plusieurs milliers d’années parmi les étoiles. Des visages l’y attendent depuis longtemps.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Pacho, un homme de 58 ans, arrive dans un vieux village presque en ruines après un voyage de plusieurs milliers d’années parmi les étoiles. Il y est accueilli par des visages qui l’attendent depuis longtemps.</p><div class=\"project-prose\"><p>Pacho vit loin du village de son enfance, qu’il a été contraint de fuir il y a un demi-siècle. Un matin, il retrouve une vieille photographie qui l’entraîne dans un voyage imaginaire de retour vers sa terre natale.</p><p>À travers la mémoire, le grain de la pellicule et des univers peuplés d’étoiles, Pacho entreprend un retour intérieur et erre dans les rues désertes de son village. Des visages du passé surgissent de l’ombre pour le confronter à la violence qui a marqué sa vie.</p><p><i>Las Almas ni los Ojos</i> réimagine l’une des premières photographies de la violence moderne en Colombie et en fait un territoire vivant, où l’imagination devient un acte de résistance, de guérison et de confrontation avec le traumatisme collectif.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "César Alejandro Jaimes, Canela Reyes"
+        ],
+        [
+          "Production",
+          "Laura Nogal"
+        ],
+        [
+          "Image",
+          "Luis Fernando Rojas"
+        ],
+        [
+          "Création lumière",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Sociétés de production",
+          "Los Niños Films · Jarana Cine (coproduction) · Fasmas Cine, en coproduction avec Mito Films · Welt Films"
+        ]
+      ]
+    },
+    {
+      "titulo": "Prix",
+      "html": "<ul class=\"project-awards\"><li>Prix de la meilleure réalisation — Compétition Colombie, FICCI 2026</li><li>Sélection officielle — Compétition Colombie, FICCI 2026</li></ul>"
+    },
+    {
+      "titulo": "Photogrammes",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/almas-0-960.webp\" srcset=\"/assets/optimized/almas-0-480.webp 480w, /assets/optimized/almas-0-960.webp 960w, /assets/optimized/almas-0-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1920\" height=\"1440\" alt=\"Las Almas ni los Ojos — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure><figure><img class=\"film-still\" src=\"/assets/optimized/almas-1-960.webp\" srcset=\"/assets/optimized/almas-1-480.webp 480w, /assets/optimized/almas-1-960.webp 960w, /assets/optimized/almas-1-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1920\" height=\"1174\" alt=\"Las Almas ni los Ojos — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure><figure><img class=\"film-still\" src=\"/assets/optimized/almas-2-960.webp\" srcset=\"/assets/optimized/almas-2-480.webp 480w, /assets/optimized/almas-2-960.webp 960w, /assets/optimized/almas-2-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1920\" height=\"1080\" alt=\"Las Almas ni los Ojos — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure><figure><img class=\"film-still\" src=\"/assets/optimized/almas-3-960.webp\" srcset=\"/assets/optimized/almas-3-480.webp 480w, /assets/optimized/almas-3-960.webp 960w, /assets/optimized/almas-3-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1920\" height=\"1080\" alt=\"Las Almas ni los Ojos — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "descripcion": "Films and work by Sebastián Pinzón Silva. Filter by directing, cinematography, camera or editing.",
+  "filtros": {
+    "todos": "All",
+    "direccion": "Directing",
+    "fotografia": "Cinematography",
+    "camara": "Camera",
+    "iluminacion": "Lighting design",
+    "edicion": "Editing",
+    "asesoria": "Creative advising"
+  }
+}

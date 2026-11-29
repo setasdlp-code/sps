@@ -2,7 +2,7 @@ const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 
 function projectUrl(key, filter = 'todos') {
-  return '/' + key + '/' + (filter !== 'todos' ? '?tipo=' + encodeURIComponent(filter) : '');
+  return SITE.prefix + '/' + key + '/' + (filter !== 'todos' ? '?tipo=' + encodeURIComponent(filter) : '');
 }
 
 function configureNextProject(container, key, filter = 'todos') {
@@ -29,7 +29,7 @@ function configureNextProject(container, key, filter = 'todos') {
 }
 
 if (typeof projectCatalogue !== 'undefined') {
-  const key = location.pathname.split('/').filter(Boolean)[0];
+  const key = location.pathname.slice(SITE.prefix.length).split('/').filter(Boolean)[0];
   if (projectCatalogue[key]) {
     const requested = new URLSearchParams(location.search).get('tipo');
     const filter = projectOrders[requested]?.includes(key) ? requested : 'todos';

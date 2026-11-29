@@ -5,13 +5,13 @@ copyButton.addEventListener('click', async () => {
   const text = document.querySelector('#biography-copy').innerText.trim();
   try {
     await navigator.clipboard.writeText(text);
-    status.textContent = 'Texto copiado.';
+    status.textContent = SITE.t.copied;
   } catch {
     const selection = window.getSelection();
     const range = document.createRange();
     range.selectNodeContents(document.querySelector('#biography-copy'));
     selection.removeAllRanges();
     selection.addRange(range);
-    status.textContent = 'Selecciona y copia el texto con el teclado.';
+    status.textContent = SITE.t.copyManual;
   }
 });

@@ -1,0 +1,31 @@
+{
+  "tipo": "Long métrage documentaire",
+  "rol": "Assistanat au montage",
+  "participacion": [
+    "Assistanat au montage"
+  ],
+  "descripcion": "Documentaire de Bing Liu (Kartemquin, Hulu). Prix spécial du jury à Sundance 2018, nommé à l’Oscar.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Trois jeunes réunis par le skateboard à Rockford, dans l’Illinois, grandissent devant la caméra de l’un d’eux, entre violence domestique et entrée dans l’âge adulte.</p><div class=\"project-prose\"><p>Premier film de Bing Liu, coproduit avec Diane Moy Quon par Kartemquin Films avec POV et ITVS. Il a été présenté en première au Festival de Sundance 2018, où il a reçu le Prix spécial du jury pour un documentaire révélation.</p><p>Hulu en a acquis les droits et l’a diffusé le 17 août 2018. Il a reçu le prix du meilleur long métrage de l’IDA et a été nommé à l’Oscar du meilleur documentaire en 2019.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Bing Liu"
+        ],
+        [
+          "Production",
+          "Kartemquin Films"
+        ],
+        [
+          "Assistanat au montage",
+          "Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

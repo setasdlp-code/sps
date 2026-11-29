@@ -1,0 +1,27 @@
+{
+  "tipo": "Documentary",
+  "rol": "Camera",
+  "participacion": [
+    "Camera"
+  ],
+  "descripcion": "James D. Stern and Fernando Villena's documentary about the August Wilson Monologue Competition. Sundance 2020, Netflix.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Six high school students prepare August Wilson monologues, hoping to reach Broadway at the national final of the competition that bears his name.</p><div class=\"project-prose\"><p>Directed by James D. Stern and Fernando Villena, the documentary follows six young people through the 2018 August Wilson Monologue Competition, created in 2007 to bring the work of the playwright of Fences and The Piano Lesson to new generations. The final is held at the August Wilson Theatre on Broadway.</p><p>It premiered at the 2020 Sundance Film Festival, where it received the Festival Favorite audience award. Netflix acquired worldwide rights and released it on December 11, 2020. Viola Davis and John Legend are executive producers.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Directors",
+          "James D. Stern and Fernando Villena"
+        ],
+        [
+          "Camera",
+          "Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

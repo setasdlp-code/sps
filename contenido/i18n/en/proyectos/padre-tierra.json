@@ -1,0 +1,52 @@
+{
+  "tipo": "Documentary audio series",
+  "rol": "Creative advising · Location sound",
+  "participacion": [
+    "Creative advisor",
+    "Location sound"
+  ],
+  "descripcion": "Canela Reyes's documentary podcast with Alejandro Reyes Posada about land in Colombia. Simón Bolívar Award.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">A daughter talks with her father, a researcher of land in Colombia for more than fifty years, about land and the making of the country.</p><div class=\"project-prose\"><p>A five-episode documentary podcast directed by Canela Reyes with her father, Alejandro Reyes Posada, drawing on more than five decades of research on land in Colombia. It is a production of Jarana Cine and Cerosetenta (Universidad de los Andes), released in 2023.</p><p>It won the Simón Bolívar National Journalism Award in the audio interview category.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director",
+          "Canela Reyes"
+        ],
+        [
+          "Producers",
+          "Daniela Bohórquez, Goldy Levy"
+        ],
+        [
+          "Creative advisor and location sound",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Sound design and mix",
+          "Manuel Suárez, Federico Serna, Nicolás Gutiérrez — Tembe Laboratorio Sonoro"
+        ],
+        [
+          "Production companies",
+          "Jarana Cine · Cerosetenta Podcast"
+        ],
+        [
+          "Support",
+          "Friedrich-Ebert-Stiftung — Fescol"
+        ]
+      ]
+    },
+    {
+      "titulo": "Listen to the episodes",
+      "html": "<div class=\"podcast-episodes\"><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/3dMtGBr6KlF06MpOUDPaxn\" title=\"Padre, Tierra — Episode 2 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/6Mg3BsrnCizpeXeCnRZt2Q\" title=\"Padre, Tierra — Episode 3 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/53yTSGBJjrikl5OGIMf1dJ\" title=\"Padre, Tierra — Episode 4 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/5Uu9KROdsnEg6nhIMnar32\" title=\"Padre, Tierra — Episode 5 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe></div>"
+    },
+    {
+      "titulo": "Stills",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/padre-tierra-960.webp\" srcset=\"/assets/optimized/padre-tierra-480.webp 480w, /assets/optimized/padre-tierra-960.webp 960w, /assets/optimized/padre-tierra-1000.webp 1000w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1000\" height=\"1777\" alt=\"Padre, Tierra — Still\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

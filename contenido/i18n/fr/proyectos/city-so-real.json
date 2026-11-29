@@ -1,0 +1,39 @@
+{
+  "tipo": "Cinéma documentaire",
+  "rol": "Caméra",
+  "participacion": [
+    "Caméra"
+  ],
+  "descripcion": "Série documentaire de Steve James sur l’élection municipale de Chicago en 2019 et la ville en 2020. National Geographic et Hulu.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Chicago élit son maire en 2019 et, un an plus tard, affronte la pandémie et les manifestations qui suivent le meurtre de George Floyd.</p><div class=\"project-prose\"><p>Série documentaire en cinq épisodes réalisée par Steve James. Elle part de la décision de Rahm Emanuel de ne pas se représenter et suit la campagne municipale de 2019, conclue par le second tour entre Lori Lightfoot et Toni Preckwinkle et par l’élection de Lightfoot.</p><p>Le dernier épisode revient sur la ville en 2020, pendant la pandémie de COVID-19 et les manifestations qui suivent le meurtre de George Floyd. La série a été diffusée sur National Geographic le 29 octobre 2020, puis sur Hulu le lendemain.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Steve James"
+        ],
+        [
+          "Production",
+          "Zak Piper"
+        ],
+        [
+          "Image",
+          "Jackson James et Kevin Shaw"
+        ],
+        [
+          "Montage",
+          "David E. Simpson"
+        ],
+        [
+          "Caméra",
+          "Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

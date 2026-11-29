@@ -1,0 +1,26 @@
+{
+  "tipo": "Court métrage documentaire",
+  "rol": "Réalisation",
+  "participacion": [
+    "Réalisation"
+  ],
+  "descripcion": "Portrait musical de San Basilio de Palenque, premier village libre des Amériques, entre la vie, la mort et le rythme de ses chants.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">À San Basilio de Palenque, premier village des Amériques à s’être libéré de la domination coloniale européenne, la vie et la mort s’accompagnent de musique.</p><div class=\"project-prose\"><p>Tourné en 2016, <i>Palenque</i> est un portrait rythmique du village : ses chants funèbres, ses fêtes, ses rues et la langue qu’il a conservée pendant plus de quatre cents ans. Le film suit cette pulsation musicale pour montrer comment une petite communauté porte une mémoire qui occupe une place centrale dans la culture colombienne.</p></div>"
+    },
+    {
+      "titulo": "Fiche technique",
+      "html": "<ul class=\"project-facts\"><li>Court métrage documentaire</li><li>25 min / HD numérique / couleur / 5.1 / 2017</li><li>Tourné en Colombie, dans le département de Bolívar</li><li>Réalisé par Sebastián Pinzón</li><li>Première : Locarno, compétition Pardi di Domani</li></ul>"
+    },
+    {
+      "titulo": "Prix",
+      "html": "<ul class=\"project-awards\"><li>Prix du public du meilleur court métrage — 6e Panorama du cinéma colombien à Paris</li><li>Meilleur court métrage international — Festival de Curtas Belo Horizonte</li><li>Meilleur documentaire étudiant — Palm Springs ShortFest, 2018</li><li>Prix du public du court métrage — Rencontres de Toulouse – Cinélatino, 2018</li><li>Prix SIGNIS du court métrage — Rencontres de Toulouse – Cinélatino, 2018</li><li>Meilleur court métrage latino-américain — FICValdivia, 2017</li><li>Prix du jury étudiant — Directors Guild of America (DGA), 2017</li></ul>"
+    },
+    {
+      "titulo": "Sélections officielles",
+      "html": "<ul class=\"project-awards\"><li>Locarno Film Festival (Pardi di Domani)</li><li>New Directors/New Films (New York)</li><li>True/False Film Fest</li><li>Camden International Film Festival</li><li>Festival dei Popoli (Florence)</li><li>FICValdivia</li><li>RIDM (Montréal)</li><li>San Francisco International Film Festival</li><li>Rencontres de Toulouse – Cinélatino</li><li>FICCI (Carthagène)</li><li>Palm Springs ShortFest</li></ul>"
+    }
+  ]
+}

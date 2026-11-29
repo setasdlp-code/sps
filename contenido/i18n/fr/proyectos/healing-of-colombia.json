@@ -1,0 +1,33 @@
+{
+  "tipo": "Court métrage documentaire · National Geographic",
+  "rol": "Réalisation · Image · Montage",
+  "participacion": [
+    "Réalisation",
+    "Image",
+    "Montage"
+  ],
+  "descripcion": "Court métrage de National Geographic sur María de los Santos, déplacée de La Bonga, qui accompagne « The Healing of Colombia » (janvier 2018).",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Après 52 ans de guerre, la Colombie tente de guérir. María de los Santos, déplacée de La Bonga, ne peut toujours pas rentrer chez elle.</p><div class=\"project-prose\"><p>Court métrage documentaire commandé par National Geographic pour accompagner « The Healing of Colombia », le reportage d’Alma Guillermoprieto, avec des photographies de Juan Arredondo, publié dans le numéro de janvier 2018 du magazine.</p><p>Le reportage parcourt le pays après l’accord de paix de 2016 et la remise des armes des FARC à l’ONU en juin 2017. Son point de départ est El Salado (Bolívar), où les paramilitaires ont assassiné 66 personnes en février 2000 et dont les habitants, tous déplacés, sont revenus deux ans plus tard pour reconstruire le village.</p><p>Le court métrage suit María de los Santos Cásseres, de La Bonga, un village palenquero du Bolívar dont les habitants ont fui en 2001 après une menace paramilitaire. Des années après l’accord de paix, elle ne peut toujours pas revenir vivre sur sa terre. María de los Santos est aussi l’une des protagonistes de <a href=\"/fr/labonga/\"><i>La Bonga</i></a> (2023).</p></div>"
+    },
+    {
+      "titulo": "Article",
+      "html": "<ul class=\"project-facts\"><li><i>The Healing of Colombia</i> — National Geographic, janvier 2018</li><li>Texte : Alma Guillermoprieto · Photographies : Juan Arredondo</li></ul><a class=\"film-source-link\" href=\"https://www.nationalgeographic.com/magazine/article/colombia-civil-war-farc-guerillas-peace\" target=\"_blank\" rel=\"noopener\">Lire l’article sur National Geographic ↗</a>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation, image et montage",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Production",
+          "National Geographic"
+        ]
+      ]
+    }
+  ]
+}

@@ -5,3 +5,7 @@ site/next-projects.js
 site/project-details.js
 site/sitemap.xml
 __pycache__/
+site/en/
+site/fr/
+site/next-projects.*.js
+site/project-details.*.js

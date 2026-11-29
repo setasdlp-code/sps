@@ -36,6 +36,8 @@ build.py                   genera las páginas HTML de site/ a partir de conteni
 
 **Biografía:** editar `contenido/bio.html`.
 
+**Idiomas:** el español es la fuente. Las traducciones viven en `contenido/i18n/en/` y `contenido/i18n/fr/` (`sitio.json`, `bio.html` y `proyectos/<clave>.json` con los mismos campos de texto y el mismo número y orden de secciones). Al cambiar un texto en español hay que actualizar también esas dos versiones; si falta un archivo, `build.py` avisa y usa el español. Se publican en `/en/` y `/fr/`.
+
 ## Ver el sitio en el computador
 
 ```

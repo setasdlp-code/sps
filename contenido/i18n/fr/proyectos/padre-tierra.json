@@ -1,0 +1,52 @@
+{
+  "tipo": "Série documentaire sonore",
+  "rol": "Conseil artistique · Son direct",
+  "participacion": [
+    "Conseil artistique",
+    "Son direct"
+  ],
+  "descripcion": "Podcast documentaire de Canela Reyes avec Alejandro Reyes Posada sur la terre en Colombie. Prix Simón Bolívar.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Une fille s’entretient avec son père, chercheur sur la question foncière en Colombie depuis plus de cinquante ans, de la terre et de la construction du pays.</p><div class=\"project-prose\"><p>Podcast documentaire en cinq épisodes réalisé par Canela Reyes avec son père, Alejandro Reyes Posada, à partir de plus de cinq décennies de recherche sur la terre en Colombie. C’est une production de Jarana Cine et de Cerosetenta (Universidad de los Andes), publiée en 2023.</p><p>Il a reçu le Prix national de journalisme Simón Bolívar dans la catégorie entretien audio.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Canela Reyes"
+        ],
+        [
+          "Production",
+          "Daniela Bohórquez, Goldy Levy"
+        ],
+        [
+          "Conseil artistique et son direct",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Conception sonore et mixage",
+          "Manuel Suárez, Federico Serna, Nicolás Gutiérrez — Tembe Laboratorio Sonoro"
+        ],
+        [
+          "Sociétés de production",
+          "Jarana Cine · Cerosetenta Podcast"
+        ],
+        [
+          "Soutiens",
+          "Friedrich-Ebert-Stiftung — Fescol"
+        ]
+      ]
+    },
+    {
+      "titulo": "Écouter les épisodes",
+      "html": "<div class=\"podcast-episodes\"><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/3dMtGBr6KlF06MpOUDPaxn\" title=\"Padre, Tierra — Épisode 2 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/6Mg3BsrnCizpeXeCnRZt2Q\" title=\"Padre, Tierra — Épisode 3 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/53yTSGBJjrikl5OGIMf1dJ\" title=\"Padre, Tierra — Épisode 4 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe><iframe class=\"podcast-player\" src=\"https://open.spotify.com/embed/episode/5Uu9KROdsnEg6nhIMnar32\" title=\"Padre, Tierra — Épisode 5 — Audio\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe></div>"
+    },
+    {
+      "titulo": "Photogrammes",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/padre-tierra-960.webp\" srcset=\"/assets/optimized/padre-tierra-480.webp 480w, /assets/optimized/padre-tierra-960.webp 960w, /assets/optimized/padre-tierra-1000.webp 1000w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1000\" height=\"1777\" alt=\"Padre, Tierra — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "tipo": "Clip musical",
+  "rol": "Image · Montage",
+  "participacion": [
+    "Image et montage"
+  ],
+  "descripcion": "Court métrage de Cyrus Moussavi sur quatre morceaux de Jazz Codes de Moor Mother, tourné entre le Mojave et Leimert Park. Sur MUBI.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Moor Mother traverse le désert du Mojave et arrive à Leimert Park pour jouer avec les aînés du Pan Afrikan Peoples Arkestra.</p><div class=\"project-prose\"><p>Court métrage de 14 minutes réalisé par Cyrus Moussavi, qui accompagne l’album Jazz Codes de Moor Mother (Camae Ayewa), paru chez ANTI- en juillet 2022. Il réunit quatre morceaux de l’album : « Woody Shaw », « Barely Woke », « Umanzi » et « April 7 ».</p><p>La partie tournée à Los Angeles a été filmée au siège du Pan Afrikan Peoples Arkestra à Leimert Park, orchestre communautaire fondé par Horace Tapscott en 1961, avec des musiciens comme Henry « The Skipper » Franklin et Michael Session. Il est disponible sur MUBI.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Cyrus Moussavi"
+        ],
+        [
+          "Image",
+          "Sebastián Pinzón, Timothy Fryett"
+        ],
+        [
+          "Montage",
+          "Cyrus Moussavi et Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

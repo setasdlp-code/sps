@@ -1,0 +1,22 @@
+{
+  "tipo": "Court métrage documentaire",
+  "rol": "Réalisation",
+  "participacion": [
+    "Réalisation"
+  ],
+  "descripcion": "Court métrage documentaire (2011) sur Humberto Camargo, pêcheur de la Ciénaga Grande de Santa Marta, après la violence et le désastre environnemental.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Humberto Camargo pêche dans la Ciénaga Grande de Santa Marta, où le massacre et la dégradation de l’environnement ont transformé la vie des familles de pêcheurs.</p><div class=\"project-prose\"><p>Court métrage documentaire de 2011 sur Humberto Camargo, pêcheur de la Ciénaga Grande de Santa Marta. Il montre des familles de pêcheurs déplacées par le conflit armé qui a frappé la région dix ans plus tôt et qui vivent aujourd’hui dans la pauvreté, aggravée par la dégradation de la lagune.</p><p>Il a été projeté à DOC NYC, dans la section Latin American Visions.</p></div>"
+    },
+    {
+      "titulo": "Fiche technique",
+      "html": "<ul class=\"project-facts\"><li>Court métrage documentaire</li><li>11 min / 2011</li></ul>"
+    },
+    {
+      "titulo": "Festivals",
+      "html": "<ul class=\"project-awards\"><li>Sélection officielle — DOC NYC, Latin American Visions</li></ul>"
+    }
+  ]
+}

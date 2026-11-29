@@ -164,7 +164,13 @@ La voz no cambia; el tono sí.
 
 ---
 
-## Preguntas abiertas
+## Decisiones (2026-11-29)
+
+- **Idiomas:** el sitio se publica en español (por defecto), inglés (/en/) y francés (/fr/).
+- **Humor:** solo en entrevistas; nunca en el sitio.
+- **Nombre:** "Sebastián Pinzón" en todos los contextos, incluidos créditos y biografía.
+
+## Preguntas abiertas (resueltas arriba salvo la persona gramatical)
 
 ### Prioridad alta
 1. **Idioma por defecto**

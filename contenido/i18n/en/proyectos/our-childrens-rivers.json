@@ -1,0 +1,35 @@
+{
+  "tipo": "Documentary",
+  "rol": "Cinematography · Editing",
+  "participacion": [
+    "Cinematography and editing"
+  ],
+  "descripcion": "Dominic Gill's documentary short about the A'i Cofán Indigenous guard of Sinangoe, Ecuador. Honnold Foundation, 2023.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">The Sinangoe Indigenous guard patrols A'i Cofán territory in the Ecuadorian Amazon to stop gold mining.</p><div class=\"project-prose\"><p>A 15-minute documentary short directed by Dominic Gill (Encompass Films), produced with the Honnold Foundation, Amazon Frontlines and the Ceibo Alliance, and released in September 2023. It follows the Sinangoe Guard and its defense of the territory against extractivism.</p><p>Their fight led Ecuador's Constitutional Court to annul 52 mining concessions on A'i Cofán land. The film received the Indigenous film award at Films for the Forest 2023.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director",
+          "Dominic Gill"
+        ],
+        [
+          "Producers",
+          "Kate Trujillo and Peter Walle"
+        ],
+        [
+          "Cinematography",
+          "Dominic Gill and Sebastián Pinzón"
+        ],
+        [
+          "Editor",
+          "Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

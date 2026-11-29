@@ -1,0 +1,49 @@
+{
+  "tipo": "Documentary",
+  "estado": "In progress",
+  "rol": "Directing · Editing",
+  "participacion": [
+    "Co-director",
+    "Editor"
+  ],
+  "descripcion": "A roar wakes Gigante: the Ceiba de la Libertad falls and the prophecy of the town sinking returns, filmed by its own residents.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">A roar wakes Gigante in the middle of the night. The Ceiba de la Libertad, the hundred-year-old tree in the town square, has fallen.</p><div class=\"project-prose\"><p>Some cry; others recall the old prophecy: when the ceiba's roots rot, Gigante will sink into the water and disappear. The town begins to sink, slowly, and many decide to stay and adapt.</p><p>The film is shot entirely by the people of Gigante, with their phones and cameras, and with the archive of <i>Gigante en Noticias</i>, the community newscast the town recorded for decades. It is a documentary fable about collective loss and about what a community can imagine together when something it believed eternal disappears.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Directors",
+          "Canela Reyes, Sebastián Pinzón"
+        ],
+        [
+          "Producers",
+          "Laura Nogal, Julieta Cejas"
+        ],
+        [
+          "Editor",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Sound design",
+          "Antonio Ponce de León, Alexis Meynet"
+        ],
+        [
+          "Production companies",
+          "Jarana Cine · L’Œil Vif Productions"
+        ],
+        [
+          "Support",
+          "Fondo para el Desarrollo Cinematográfico (FDC) · CNC · Centre national des arts plastiques (CNAP) · Procirep – Angoa · Tënk · Scam, Brouillon d’un rêve · La Culture avec la Copie Privée"
+        ]
+      ]
+    },
+    {
+      "titulo": "Stills",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/gigante-detail-1-960.webp\" srcset=\"/assets/optimized/gigante-detail-1-480.webp 480w, /assets/optimized/gigante-detail-1-960.webp 960w, /assets/optimized/gigante-detail-1-1280.webp 1280w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1280\" height=\"958\" alt=\"Gigante — Still\" loading=\"lazy\" decoding=\"async\"></figure><figure><img class=\"film-still\" src=\"/assets/optimized/gigante-detail-2-960.webp\" srcset=\"/assets/optimized/gigante-detail-2-480.webp 480w, /assets/optimized/gigante-detail-2-960.webp 960w, /assets/optimized/gigante-detail-2-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1920\" height=\"1425\" alt=\"Gigante — Still\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

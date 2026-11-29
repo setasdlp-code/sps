@@ -1,0 +1,33 @@
+{
+  "tipo": "Documentary short · National Geographic",
+  "rol": "Directing · Cinematography · Editing",
+  "participacion": [
+    "Director",
+    "Cinematography",
+    "Editor"
+  ],
+  "descripcion": "National Geographic short about María de los Santos, displaced from La Bonga, accompanying “The Healing of Colombia” (January 2018).",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">After 52 years of war, Colombia is trying to heal. María de los Santos, displaced from La Bonga, still cannot return home.</p><div class=\"project-prose\"><p>A documentary short commissioned by National Geographic to accompany “The Healing of Colombia,” Alma Guillermoprieto's story with photographs by Juan Arredondo, published in the magazine's January 2018 issue.</p><p>The story travels the country after the 2016 peace agreement and the FARC's handover of weapons to the UN in June 2017. Its starting point is El Salado (Bolívar), where paramilitaries killed 66 people in February 2000 and whose residents, all of them displaced, returned two years later to rebuild the town.</p><p>The short follows María de los Santos Cásseres, from La Bonga, a Palenquero village in Bolívar whose residents fled in 2001 after a paramilitary threat. Years after the peace agreement, she still cannot go back to live on her land. María de los Santos is also at the center of <a href=\"/en/labonga/\"><i>La Bonga</i></a> (2023).</p></div>"
+    },
+    {
+      "titulo": "Article",
+      "html": "<ul class=\"project-facts\"><li><i>The Healing of Colombia</i> — National Geographic, January 2018</li><li>Text: Alma Guillermoprieto · Photographs: Juan Arredondo</li></ul><a class=\"film-source-link\" href=\"https://www.nationalgeographic.com/magazine/article/colombia-civil-war-farc-guerillas-peace\" target=\"_blank\" rel=\"noopener\">Read the article on National Geographic ↗</a>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director, cinematography and editor",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Producer",
+          "National Geographic"
+        ]
+      ]
+    }
+  ]
+}

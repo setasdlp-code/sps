@@ -27,8 +27,8 @@ function filterProjects(filter, updateUrl = false) {
     if (link.dataset.filter === filter) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  document.title = (filter === 'todos' ? 'Portafolio' : filterLinks.find(link => link.dataset.filter === filter).textContent) + ' — Sebastián Pinzón Silva';
-  counter.textContent = count + (count === 1 ? ' proyecto' : ' proyectos');
+  document.title = (filter === 'todos' ? SITE.t.portfolio : filterLinks.find(link => link.dataset.filter === filter).textContent) + ' — ' + SITE.name;
+  counter.textContent = count + ' ' + (count === 1 ? SITE.t.project : SITE.t.projects);
   if (updateUrl && location.pathname + location.search !== filterPaths[filter]) {
     history.pushState({ portfolio: { view: 'grid', filter } }, '', filterPaths[filter]);
   }

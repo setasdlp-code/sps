@@ -1,0 +1,49 @@
+{
+  "tipo": "Cinéma documentaire",
+  "estado": "En cours",
+  "rol": "Réalisation · Montage",
+  "participacion": [
+    "Coréalisation",
+    "Montage"
+  ],
+  "descripcion": "Un fracas réveille Gigante : le Ceiba de la Liberté s’effondre et la prophétie de l’engloutissement du village ressurgit, filmée par ses propres habitants.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Un fracas réveille Gigante en pleine nuit. Le Ceiba de la Liberté, l’arbre centenaire de la place, est tombé.</p><div class=\"project-prose\"><p>Certains pleurent ; d’autres se souviennent de la vieille prophétie : quand les racines du ceiba pourriront, Gigante s’enfoncera dans l’eau et disparaîtra. Le village commence à s’enfoncer, lentement, et beaucoup décident de rester et de s’adapter.</p><p>Le film est entièrement tourné par les habitants de Gigante, avec leurs téléphones et leurs caméras, et avec les archives de <i>Gigante en Noticias</i>, le journal télévisé communautaire que le village a enregistré pendant des décennies. C’est une fable documentaire sur la perte collective et sur ce qu’une communauté peut imaginer ensemble quand disparaît ce qu’elle croyait éternel.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Canela Reyes, Sebastián Pinzón"
+        ],
+        [
+          "Production",
+          "Laura Nogal, Julieta Cejas"
+        ],
+        [
+          "Montage",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Conception sonore",
+          "Antonio Ponce de León, Alexis Meynet"
+        ],
+        [
+          "Sociétés de production",
+          "Jarana Cine · L’Œil Vif Productions"
+        ],
+        [
+          "Soutiens",
+          "Fondo para el Desarrollo Cinematográfico (FDC) · CNC · Centre national des arts plastiques (CNAP) · Procirep – Angoa · Tënk · Scam, Brouillon d’un rêve · La Culture avec la Copie Privée"
+        ]
+      ]
+    },
+    {
+      "titulo": "Photogrammes",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/gigante-detail-1-960.webp\" srcset=\"/assets/optimized/gigante-detail-1-480.webp 480w, /assets/optimized/gigante-detail-1-960.webp 960w, /assets/optimized/gigante-detail-1-1280.webp 1280w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1280\" height=\"958\" alt=\"Gigante — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure><figure><img class=\"film-still\" src=\"/assets/optimized/gigante-detail-2-960.webp\" srcset=\"/assets/optimized/gigante-detail-2-480.webp 480w, /assets/optimized/gigante-detail-2-960.webp 960w, /assets/optimized/gigante-detail-2-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"1920\" height=\"1425\" alt=\"Gigante — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

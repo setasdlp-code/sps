@@ -1,0 +1,31 @@
+{
+  "tipo": "Music video",
+  "rol": "Cinematography · Editing",
+  "participacion": [
+    "Cinematography and editing"
+  ],
+  "descripcion": "Cyrus Moussavi's music video for Moor Mother's “Woody Shaw” featuring Melanie Charles, the first single from Jazz Codes (ANTI-, 2022).",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">At the home of the Pan Afrikan Peoples Arkestra, Moor Mother performs a poem dedicated to the trumpeter Woody Shaw.</p><div class=\"project-prose\"><p>A music video directed by Cyrus Moussavi for “Woody Shaw,” featuring Melanie Charles, the first single from Jazz Codes, Moor Mother's album released by ANTI- on July 1, 2022. It came out in June of that year.</p><p>It was filmed at the home of the Pan Afrikan Peoples Arkestra in Leimert Park, Los Angeles, founded by Horace Tapscott in 1961. It includes the voice of bassist Henry Franklin speaking about Shaw.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director",
+          "Cyrus Moussavi"
+        ],
+        [
+          "Cinematography",
+          "Sebastián Pinzón, Timothy Fryett"
+        ],
+        [
+          "Editors",
+          "Cyrus Moussavi and Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

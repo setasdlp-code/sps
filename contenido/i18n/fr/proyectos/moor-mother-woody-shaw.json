@@ -1,0 +1,31 @@
+{
+  "tipo": "Clip musical",
+  "rol": "Image · Montage",
+  "participacion": [
+    "Image et montage"
+  ],
+  "descripcion": "Clip de Cyrus Moussavi pour « Woody Shaw » de Moor Mother avec Melanie Charles, premier single de Jazz Codes (ANTI-, 2022).",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Au siège du Pan Afrikan Peoples Arkestra, Moor Mother dit un poème dédié au trompettiste Woody Shaw.</p><div class=\"project-prose\"><p>Clip réalisé par Cyrus Moussavi pour « Woody Shaw », avec Melanie Charles, premier single de Jazz Codes, l’album de Moor Mother paru chez ANTI- le 1er juillet 2022. Il est sorti en juin de la même année.</p><p>Il a été tourné au siège du Pan Afrikan Peoples Arkestra à Leimert Park, Los Angeles, fondé par Horace Tapscott en 1961. On y entend la voix du contrebassiste Henry Franklin évoquant Shaw.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Cyrus Moussavi"
+        ],
+        [
+          "Image",
+          "Sebastián Pinzón, Timothy Fryett"
+        ],
+        [
+          "Montage",
+          "Cyrus Moussavi et Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}

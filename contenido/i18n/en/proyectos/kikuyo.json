@@ -1,0 +1,55 @@
+{
+  "tipo": "Documentary short",
+  "estado": "In progress",
+  "rol": "Directing · Cinematography · Editing",
+  "participacion": [
+    "Co-director",
+    "Co-writer",
+    "Cinematography",
+    "Editor"
+  ],
+  "descripcion": "Kikuyo spreads its tentacles across my city: it advances gently and forcefully, moving through brick and concrete while we sleep.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Kikuyo spreads its tentacles across my city: it advances gently and forcefully, moving through brick and concrete while we sleep.</p><div class=\"project-prose\"><p>Kikuyo is an ancestral, omnipresent force that consumes everything in its path, every sidewalk and every childhood memory. We have played, loved and slept on its green, soft, comfortable surface, and one day we will also rest forever beneath it.</p><p>Kikuyo surrounds Bogotá and covers it completely, becoming invisible to those of us born after its arrival. Almost a hundred years later, it is impossible to imagine our landscape without it. <i>Pennisetum clandestinum</i>, described in botanical encyclopedias as aggressive, greedy and bold, is a testament to colonization: a relentless devourer that shapes the environment.</p><p>This film is a poem dedicated to Kikuyo, guided by voices that narrate its relentless invasion of abandoned houses and buildings in Bogotá. It explores the intimate connection between colonization and forgetting, and the silent, restless homogenization that grasses create around the world. Kikuyo tells the story of a forgotten city devoured by a kind of grass that will keep thriving long after we are all gone.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Directors",
+          "Sebastián Pinzón, Canela Reyes"
+        ],
+        [
+          "Writers",
+          "Sebastián Pinzón, Canela Reyes, Daniela Rocha"
+        ],
+        [
+          "Cinematography",
+          "Sebastián Pinzón, Gabriella García-Pardo"
+        ],
+        [
+          "Editor",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Sound design and mix",
+          "Antonio Ponce de León"
+        ],
+        [
+          "Production company",
+          "Jarana Cine"
+        ],
+        [
+          "Support",
+          "Documentary short film production grant, Proimágenes Colombia / FDC (2025) · Climate Crisis + Media Arts (CC+MA) Grant, Northwestern University (2023)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Stills",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/kikuyo-detail-0-960.webp\" srcset=\"/assets/optimized/kikuyo-detail-0-480.webp 480w, /assets/optimized/kikuyo-detail-0-960.webp 960w, /assets/optimized/kikuyo-detail-0-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"3840\" height=\"2880\" alt=\"Kikuyo — Still\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

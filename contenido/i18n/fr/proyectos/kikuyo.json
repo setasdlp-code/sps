@@ -1,0 +1,55 @@
+{
+  "tipo": "Court métrage documentaire",
+  "estado": "En cours",
+  "rol": "Réalisation · Image · Montage",
+  "participacion": [
+    "Coréalisation",
+    "Coscénariste",
+    "Image",
+    "Montage"
+  ],
+  "descripcion": "Le kikuyo étend ses tentacules sur ma ville : il avance doucement et résolument, il traverse la brique et le béton pendant que nous dormons.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Le kikuyo étend ses tentacules sur ma ville : il avance doucement et résolument, il traverse la brique et le béton pendant que nous dormons.</p><div class=\"project-prose\"><p>Le kikuyo est une force ancestrale, omniprésente, qui consume tout sur son passage, chaque trottoir et chaque souvenir d’enfance. Nous avons joué, aimé et dormi sur sa surface verte, douce, confortable, et un jour nous reposerons aussi pour toujours sous lui.</p><p>Le kikuyo entoure Bogotá et la recouvre entièrement, jusqu’à devenir invisible pour celles et ceux qui sont nés après son arrivée. Près de cent ans plus tard, il est impossible d’imaginer notre paysage sans lui. Le <i>Pennisetum clandestinum</i>, décrit dans les encyclopédies botaniques comme agressif, avide et audacieux, est un témoin de la colonisation : un dévoreur implacable qui façonne le milieu.</p><p>Ce film est un poème dédié au kikuyo, guidé par des voix qui racontent son invasion implacable des maisons et des bâtiments abandonnés de Bogotá. C’est une exploration du lien intime entre colonisation et oubli, et de l’homogénéisation silencieuse et inquiète que les pâturages produisent dans le monde entier. <i>Kikuyo</i> raconte l’histoire d’une ville oubliée, dévorée par une herbe qui continuera de prospérer bien après notre disparition.</p></div>"
+    },
+    {
+      "titulo": "Générique",
+      "creditos": [
+        [
+          "Réalisation",
+          "Sebastián Pinzón, Canela Reyes"
+        ],
+        [
+          "Scénario",
+          "Sebastián Pinzón, Canela Reyes, Daniela Rocha"
+        ],
+        [
+          "Image",
+          "Sebastián Pinzón, Gabriella García-Pardo"
+        ],
+        [
+          "Montage",
+          "Sebastián Pinzón"
+        ],
+        [
+          "Conception sonore et mixage",
+          "Antonio Ponce de León"
+        ],
+        [
+          "Société de production",
+          "Jarana Cine"
+        ],
+        [
+          "Soutiens",
+          "Aide à la production de court métrage documentaire, Proimágenes Colombia / FDC (2025) · Climate Crisis + Media Arts (CC+MA) Grant, Northwestern University (2023)"
+        ]
+      ]
+    },
+    {
+      "titulo": "Photogrammes",
+      "html": "<div class=\"project-gallery\"><figure><img class=\"film-still\" src=\"/assets/optimized/kikuyo-detail-0-960.webp\" srcset=\"/assets/optimized/kikuyo-detail-0-480.webp 480w, /assets/optimized/kikuyo-detail-0-960.webp 960w, /assets/optimized/kikuyo-detail-0-1600.webp 1600w\" sizes=\"(max-width:620px) calc(100vw - 40px), (max-width:900px) calc(100vw - 64px), 900px\" width=\"3840\" height=\"2880\" alt=\"Kikuyo — Photogramme\" loading=\"lazy\" decoding=\"async\"></figure></div>"
+    }
+  ]
+}

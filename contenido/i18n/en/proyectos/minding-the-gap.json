@@ -1,0 +1,31 @@
+{
+  "tipo": "Feature documentary",
+  "rol": "Assistant editor",
+  "participacion": [
+    "Assistant editor"
+  ],
+  "descripcion": "Bing Liu's documentary (Kartemquin, Hulu). Special Jury Award at Sundance 2018 and Oscar nominee.",
+  "secciones": [
+    {
+      "titulo": "Synopsis",
+      "html": "<p class=\"project-lead\">Three young men bonded by skateboarding in Rockford, Illinois, grow up in front of one of their cameras, amid domestic violence and the passage into adulthood.</p><div class=\"project-prose\"><p>Bing Liu's first feature, produced with Diane Moy Quon by Kartemquin Films with POV and ITVS. It premiered at the 2018 Sundance Film Festival, where it received the U.S. Documentary Special Jury Award for Breakthrough Filmmaking.</p><p>Hulu acquired the film and released it on August 17, 2018. It won the IDA Award for Best Feature and was nominated for the Academy Award for Best Documentary Feature in 2019.</p></div>"
+    },
+    {
+      "titulo": "Credits",
+      "creditos": [
+        [
+          "Director",
+          "Bing Liu"
+        ],
+        [
+          "Producer",
+          "Kartemquin Films"
+        ],
+        [
+          "Assistant editor",
+          "Sebastián Pinzón"
+        ]
+      ]
+    }
+  ]
+}
