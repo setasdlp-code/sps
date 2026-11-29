@@ -169,8 +169,9 @@ La voz no cambia; el tono sí.
 - **Idiomas:** el sitio se publica en español (por defecto), inglés (/en/) y francés (/fr/).
 - **Humor:** solo en entrevistas; nunca en el sitio.
 - **Nombre:** "Sebastián Pinzón" en todos los contextos, incluidos créditos y biografía.
+- **Persona gramatical:** tercera persona en todo el sitio (biografía, fichas, descripciones). La primera persona queda para notas de dirección y entrevistas fuera del sitio. Excepción: citas de la voz de una película (p. ej., el texto poético de *Kikuyo*).
 
-## Preguntas abiertas (resueltas arriba salvo la persona gramatical)
+## Preguntas abiertas (todas resueltas arriba)
 
 ### Prioridad alta
 1. **Idioma por defecto**
