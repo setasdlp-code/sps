@@ -222,16 +222,19 @@ def menu(actual=None, con_filtros=True):
     return (
         f'<body><a class="skip" href="#contenido">{T["skip"]}</a><header>'
         f'<nav aria-label="{T["navlabel"]}">' + ''.join(enlaces) + '</nav>'
-        f'<p class="wordmark"><a href="{P}/"{etiqueta}>{esc(NOMBRE)}</a></p></header>'
+        f'<div class="masthead"><p class="wordmark"><a href="{P}/"{etiqueta}>{esc(NOMBRE)}</a></p>{selector_idioma()}</div></header>'
     )
 
 
-def pie():
+def selector_idioma():
     idiomas = ''.join(
         f'<a href="{"" if l == "es" else "/" + l}{RUTA_ACTUAL[0]}" hreflang="{l}" lang="{l}"'
         + (' aria-current="true"' if l == LANG else '') + f'>{l.upper()}</a>' for l in IDIOMAS)
+    return f'<nav class="lang-switch" aria-label="Idioma / Language / Langue">{idiomas}</nav>'
+
+
+def pie():
     return (f'<footer><a href="{P}/">{esc(NOMBRE)}</a><span>© <span id="year">2026</span></span>'
-            f'<nav class="lang-switch" aria-label="Idioma / Language">{idiomas}</nav>'
             f'<a href="#contenido">{T["top"]}</a></footer>')
 
 
